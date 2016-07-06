@@ -14,9 +14,9 @@ Functions:
 
 
 
-    class GUI(object):
+        class GUI(object):
     
-    def __init__(self):
+        def __init__(self):
         #set window screen res - pixels 
         self.resolution = res_width, res_height = (1280, 720)
         self.screen = pygame.display.set_mode(self.resolution)
