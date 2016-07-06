@@ -1,4 +1,4 @@
-* GUI
+* [[GUI]]
 * Bug Check 
 * Map
 * Map Grid
