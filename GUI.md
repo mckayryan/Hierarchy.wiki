@@ -14,7 +14,7 @@ Functions:
 
 
 
-    `class GUI(object):
+    class GUI(object):
     
     def __init__(self):
         #set window screen res - pixels 
@@ -43,4 +43,4 @@ Functions:
         self.map_sub_screen.blit(self.whole_map.subsurface(self.map_segment), (0,0))
         
         #Draw to display
-        pygame.display.flip()`
+        pygame.display.flip()
