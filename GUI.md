@@ -14,7 +14,7 @@ Functions:
 
 
 
-        class GUI(object):
+    class GUI(object):
     
         def __init__(self):
         #set window screen res - pixels 
