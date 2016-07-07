@@ -7,6 +7,7 @@
 * [[Player (Person)]] 
 * [[NPC (Person)]] 
 * [[Items]]  
+* [[Placed Item(Items)]]
 * [[Menu]] 
 * [[Active Item (Items)]] 
 * [[Inventory]] 
