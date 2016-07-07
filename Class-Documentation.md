@@ -5,7 +5,7 @@
 * [[Event Queue]] 
 * [[Person]] 
 * [[Player (Person)]] 
-* [[Characters (Person)]] 
+* [[MPC (Person)]] 
 * [[Items]]  
 * [[Menu]] 
 * [[Active Item (Items)]] 
